@@ -97,5 +97,5 @@ Before either push, run `git remote -v`, `git status`, and `git diff --cached --
 - GitHub URL: unavailable until repository creation.
 - Visibility: intended Private, not yet created remotely.
 - Upload: not performed because `gh` is unavailable.
-- Local release commit: recorded in Git history after this audit file is staged.
+- Local release commit: `b6add4c` (`Initial release: RL paper reproduction and extension for IOTA 5201`).
 
