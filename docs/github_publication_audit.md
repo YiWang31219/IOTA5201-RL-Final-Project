@@ -15,7 +15,7 @@ Audit date: 2026-11-29 (Asia/Shanghai)
 - The project root originally had no Git repository, history, branch, or remote.
 - A new independent Git repository was initialized on `main`; no history or remote was overwritten.
 - The only pre-existing nested repository is the official clone under `upstream/original_repository/`. The entire `upstream/` tree is ignored and is not staged.
-- GitHub CLI (`gh`) is not installed, so authentication status cannot be checked and GitHub repository creation/upload is blocked.
+- GitHub CLI 2.106.0 was subsequently installed from GitHub's checksum-verified portable Windows archive and added to the current user's `PATH`. Authentication is still pending, so repository creation/upload remains blocked until the user completes browser login.
 - No remote origin has been configured or invented.
 
 ## Upload-set audit
@@ -71,10 +71,9 @@ No new license is asserted for upstream code. The new repository intentionally d
 
 ## Publication blocker and exact continuation commands
 
-Install GitHub CLI, authenticate through the browser, then create and push the private repository:
+Open a new PowerShell window, authenticate through the browser, then create and push the private repository:
 
 ```powershell
-winget install --id GitHub.cli
 gh auth login --hostname github.com --git-protocol https --web
 gh auth status
 gh repo create IOTA5201-RL-Final-Project `
