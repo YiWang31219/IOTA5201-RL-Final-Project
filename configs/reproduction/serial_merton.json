@@ -1,0 +1,28 @@
+{
+  "name": "reproduction_serial_merton_m3",
+  "num_echelons": 3,
+  "lead_time": 4,
+  "episode_length": 200,
+  "initial_inventory": 10,
+  "initial_pipeline_order": 10,
+  "holding_costs": [1.0, 1.0, 1.0],
+  "backorder_costs": [1.0, 1.0, 1.0],
+  "max_order": 20,
+  "alpha": 0.5,
+  "reward_mode": "official_mean",
+  "normalize_observations": true,
+  "fixed_order_cost": 0.0,
+  "demand": {
+    "process": "merton",
+    "max_demand": 20,
+    "test_data_dir": "upstream/original_repository/test_data/test_demand_merton",
+    "merton_mu": 0.00005,
+    "merton_sigma": 0.01,
+    "merton_lambda": 15.0,
+    "merton_ell1": 10.0,
+    "merton_ell2": 0.0,
+    "merton_ell3": 0.01,
+    "merton_jump_normal_std": 2.0,
+    "poisson_mean": 10.0
+  }
+}

@@ -1,0 +1,10 @@
+experiment,source,panel_or_row,demand,fixed_order_cost,echelons,method,metric,value,unit,definition_or_note
+Selected reproduction,"Figure 9",panel a,Merton,No,3,HAPPO,Cost,24.0,"unspecified cost units","Bar label rounded to one decimal; caption calls system overall cost"
+Selected reproduction,"Figure 9",panel a,Merton,No,3,PPO,Cost,26.5,"unspecified cost units","Paper's PPO is independently trained per actor; bar label rounded to one decimal"
+Selected reproduction,"Figure 9",panel a,Merton,No,3,Non-stationary base stock,Cost,29.5,"unspecified cost units","Bar label rounded to one decimal"
+Selected reproduction,"Table 2",row 1,Merton,No,3,HAPPO,Average demand fluctuation,0.742,dimensionless,"(1/M) times the sum of echelon fluctuation measures"
+Selected reproduction,"Table 2",row 1,Merton,No,3,PPO,Average demand fluctuation,0.804,dimensionless,"(1/M) times the sum of echelon fluctuation measures"
+Selected reproduction,"Table 2",row 1,Merton,No,3,Non-stationary base stock,Average demand fluctuation,0.687,dimensionless,"(1/M) times the sum of echelon fluctuation measures"
+Selected reproduction,"Table 2",row 1,Merton,No,3,HAPPO,Fluctuation amplification,91.51,percent,"F_M/F_1 - 1, expressed as a percentage"
+Selected reproduction,"Table 2",row 1,Merton,No,3,PPO,Fluctuation amplification,114.9,percent,"F_M/F_1 - 1, expressed as a percentage"
+Selected reproduction,"Table 2",row 1,Merton,No,3,Non-stationary base stock,Fluctuation amplification,71.26,percent,"F_M/F_1 - 1, expressed as a percentage"

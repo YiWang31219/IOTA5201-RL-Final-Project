@@ -1,0 +1,81 @@
+# Python caches and build products
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Environments and package caches
+.venv/
+venv/
+env/
+.conda/
+conda-env/
+pip-wheel-metadata/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local execution artifacts
+/work/
+/logs/
+/tmp/
+/outputs/
+slurm-*.out
+slurm-*.err
+
+# Large diagnostic/formal experiment artifacts retained locally
+/results/smoke_test/
+/results/pilot/
+/results/reproduction/partial_10k/
+/results/reproduction/full/
+/results/reproduction/base_stock/
+/results/extension/partial_10k/
+/results/extension/full/
+/results/reproduction/frozen_protocol.json
+/results/extension/frozen_protocol.json
+/results/reproduction/run_status.csv
+/results/reproduction/partial_reproduction_manifest.json
+
+# Model and optimizer weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+checkpoint*/
+checkpoints/
+
+# Copyright/course source material: cite or fetch separately
+/papers/
+/IOTA_Final_Project.pdf
+/docs/assignment_requirements.md
+
+# The official repository has no explicit redistribution license.
+# Fetch the pinned commit with scripts/fetch_upstream.* instead.
+/upstream/
+
+# Internal agent/session records are not publication artifacts
+/AGENTS.md
+/PROJECT_STATUS.md
+

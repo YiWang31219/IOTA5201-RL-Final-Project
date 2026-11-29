@@ -1,0 +1,12 @@
+{
+  "name": "paper_reference_nonstationary_base_stock",
+  "num_agents": 3,
+  "lead_time": 4,
+  "history_window": 40,
+  "z_value": 4.0,
+  "max_order": 20,
+  "normalized_observations": true,
+  "observation_scale": 20.0,
+  "rounding": "ceil",
+  "note": "z=8 is the paper's test-tuned reference. Formal fair comparison must select z on validation data."
+}

@@ -1,0 +1,4 @@
+experiment_id,experiment_type,method,scenario,training_seed,n_training_seeds,aggregation_level,training_steps,cost_mean,global_bullwhip_mean,standard_deviation,ci95_low,ci95_high,status,source
+external_10seed_base_stock_merton,reproduction,Base Stock,Serial M=3 Merton no fixed cost,not_available,10,mean_only,Unknown,26.449,1.440,not_available,not_available,not_available,completed_summary_only,user_provided_external
+external_10seed_ppo_merton,reproduction,PPO,Serial M=3 Merton no fixed cost,not_available,10,mean_only,Unknown,26.645,1.794,not_available,not_available,not_available,completed_summary_only,user_provided_external
+external_10seed_happo_merton,reproduction,HAPPO,Serial M=3 Merton no fixed cost,not_available,10,mean_only,Unknown,20.968,1.764,not_available,not_available,not_available,completed_summary_only,user_provided_external

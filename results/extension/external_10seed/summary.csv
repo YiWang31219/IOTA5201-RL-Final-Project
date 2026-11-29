@@ -1,0 +1,4 @@
+method,n_training_seeds,id_domain,ood_domain,id_cost_mean,ood_cost_mean,relative_cost_change_pct,id_global_bullwhip_mean,ood_global_bullwhip_mean,relative_global_bullwhip_change_pct,ood_delta_cost_pct_vs_base_stock,ood_delta_global_bullwhip_pct_vs_base_stock,status
+Base Stock,10,Merton,Walmart retail demand,26.449,43.745,65.3938,1.440,1.154,-19.8611,0.00,0.00,completed_summary_only
+PPO,10,Merton,Walmart retail demand,26.645,49.088,84.2297,1.794,1.221,-31.9398,-12.21,-5.81,completed_summary_only
+HAPPO,10,Merton,Walmart retail demand,20.968,35.231,68.0227,1.764,1.274,-27.7778,19.46,-10.40,completed_summary_only

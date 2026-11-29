@@ -1,0 +1,17 @@
+check,status,detail
+final_reproduction_coverage,PASS,3 methods x 2 metrics present
+final_extension_coverage,PASS,3 methods x 2 domains x 2 metrics present
+duplicate_final_rows,PASS,no duplicate method/domain/metric keys
+invalid_final_values,PASS,all final means are finite and non-negative
+seed_count_consistency,PASS,all final external means report n=10
+per_seed_external_values,UNAVAILABLE,user supplied means only; no seed rows fabricated
+sd_and_ci_external,UNAVAILABLE,SD and CI cannot be calculated from means alone
+method_fairness,PARTIALLY_VERIFIED,user confirmed frozen Merton policies and no Walmart retraining; raw configs unavailable
+cost_unit_consistency,UNKNOWN,exact aggregation unit not supplied; comparisons restricted to the same table
+holding_backorder_components,UNAVAILABLE,external summary reports total cost only; holding and backorder components were not inferred
+global_bullwhip_consistency,PASS,same supplied product-of-CVs definition used within final table
+paper_bullwhip_comparability,NOT_COMPARABLE,paper Table 2 uses mean CV and upstream amplification
+smoke_pilot_contamination,PASS,Smoke and Pilot artifacts excluded from final tables
+local_partial_contamination,PASS,10k Merton/Poisson diagnostics archived and excluded from final tables
+failed_run_handling,PASS,failed Base Stock Poisson attempt retained in manifest and excluded
+source_sign_check,PASS,Merton PPO delta global Bullwhip corrected to -24.58%

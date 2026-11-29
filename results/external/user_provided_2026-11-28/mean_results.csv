@@ -1,0 +1,7 @@
+source_id,domain,method,n_training_seeds,cost_mean,delta_cost_pct_vs_base_stock,global_bullwhip_mean,delta_global_bullwhip_pct_vs_base_stock,standard_deviation,seed_ids,training_budget,protocol_status,use_status
+user_screenshot_2026-11-28,Merton,Base Stock,10,26.449,0.00,1.440,0.00,Unknown,Unknown,Unknown,User states values are 10-seed means,Accepted external Part A summary
+user_screenshot_2026-11-28,Merton,PPO,10,26.645,-0.74,1.794,-24.58,Unknown,Unknown,Unknown,User states values are 10-seed means; screenshot BW delta sign corrected,Accepted external Part A summary
+user_screenshot_2026-11-28,Merton,HAPPO,10,20.968,20.72,1.764,-22.50,Unknown,Unknown,Unknown,User states values are 10-seed means,Accepted external Part A summary
+user_screenshot_2026-11-28,Walmart retail demand,Base Stock,10,43.745,0.00,1.154,0.00,Unknown,Unknown,Unknown,User confirms same frozen configuration with no Walmart tuning,Accepted external Part B zero-shot summary
+user_screenshot_2026-11-28,Walmart retail demand,PPO,10,49.088,-12.21,1.221,-5.81,Unknown,Unknown,Unknown,User confirms frozen Merton policy with no Walmart retraining/tuning,Accepted external Part B zero-shot summary
+user_screenshot_2026-11-28,Walmart retail demand,HAPPO,10,35.231,19.46,1.274,-10.40,Unknown,Unknown,Unknown,User confirms frozen Merton policy with no Walmart retraining/tuning,Accepted external Part B zero-shot summary

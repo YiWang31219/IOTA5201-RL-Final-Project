@@ -1,0 +1,22 @@
+{
+  "experiment_id": "partial_paper_ppo_seed0_train",
+  "experiment_type": "reproduction",
+  "mode": "full",
+  "method": "paper_ppo",
+  "scenario_config": "configs/reproduction/serial_merton.json",
+  "algorithm_config": "configs/algorithms/paper_ppo.json",
+  "baseline_config": null,
+  "training_seed": 0,
+  "evaluation_seed": 90000,
+  "training_steps": 10000,
+  "episode_length": 200,
+  "device": "cpu",
+  "output_root": "results/reproduction/partial_10k/runs",
+  "checkpoint_root": "results/reproduction/partial_10k/checkpoints",
+  "holding_costs": [1.0, 1.0, 1.0],
+  "backorder_costs": [1.0, 1.0, 1.0],
+  "checkpoint_interval_updates": 10,
+  "evaluation_traces": 20,
+  "deterministic_evaluation": true,
+  "warmup_histories_path": null
+}

@@ -1,0 +1,34 @@
+{
+  "phase": "Phase 10",
+  "status": "complete_summary_only",
+  "finalized_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "extension": "zero-shot Merton-to-Walmart retail-demand shift",
+  "source": "user-provided external screenshots",
+  "source_hashes_verified": true,
+  "n_training_seeds_reported": 10,
+  "aggregation": "arithmetic mean over ten seeds",
+  "per_seed_values_available": false,
+  "standard_deviation_available": false,
+  "confidence_interval_available": false,
+  "zero_shot_protocol_confirmed_by_user": true,
+  "walmart_retraining_or_tuning": false,
+  "global_bullwhip_definition": "product over i=1..3 of sigma(d_i(t,t+tau))/mu(d_i(t,t+tau))",
+  "delta_definition": "100 * (BaseStock - Method) / BaseStock",
+  "source_sign_correction": {
+    "field": "Merton PPO delta global Bullwhip",
+    "source_display": "+24.58%",
+    "correct_value": "-24.58%"
+  },
+  "unknown_fields": [
+    "seed identifiers",
+    "per-seed values",
+    "training transition budget",
+    "checkpoint-selection rule",
+    "checkpoint paths",
+    "Walmart trace identities and preprocessing",
+    "cost aggregation unit"
+  ],
+  "archived_local_poisson_snapshot": "results/extension/partial_10k/aggregate_snapshot",
+  "interpretation": "descriptive mean comparison only; not a locally rerunnable Full experiment"
+}

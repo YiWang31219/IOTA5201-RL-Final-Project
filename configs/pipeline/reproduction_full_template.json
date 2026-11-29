@@ -1,0 +1,22 @@
+{
+  "experiment_id": "replace_before_formal_run",
+  "experiment_type": "reproduction",
+  "mode": "full",
+  "method": "happo",
+  "scenario_config": "configs/reproduction/serial_merton.json",
+  "algorithm_config": "configs/algorithms/happo.json",
+  "baseline_config": null,
+  "training_seed": 0,
+  "evaluation_seed": 10000,
+  "training_steps": 3000000,
+  "episode_length": 200,
+  "device": "auto",
+  "output_root": "outputs/experiments",
+  "checkpoint_root": "outputs/checkpoints",
+  "holding_costs": [1.0, 1.0, 1.0],
+  "backorder_costs": [1.0, 1.0, 1.0],
+  "checkpoint_interval_updates": 100,
+  "evaluation_traces": 20,
+  "deterministic_evaluation": true,
+  "warmup_histories_path": null
+}

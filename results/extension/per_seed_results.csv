@@ -1,0 +1,4 @@
+experiment_id,experiment_type,method,scenario,training_seed,n_training_seeds,aggregation_level,training_steps,id_cost_mean,ood_cost_mean,id_global_bullwhip_mean,ood_global_bullwhip_mean,standard_deviation,ci95_low,ci95_high,status,source
+external_10seed_base_stock_merton_to_walmart,extension,Base Stock,Merton_to_Walmart_zero_shot,not_available,10,mean_only,Unknown,26.449,43.745,1.440,1.154,not_available,not_available,not_available,completed_summary_only,user_provided_external
+external_10seed_ppo_merton_to_walmart,extension,PPO,Merton_to_Walmart_zero_shot,not_available,10,mean_only,Unknown,26.645,49.088,1.794,1.221,not_available,not_available,not_available,completed_summary_only,user_provided_external
+external_10seed_happo_merton_to_walmart,extension,HAPPO,Merton_to_Walmart_zero_shot,not_available,10,mean_only,Unknown,20.968,35.231,1.764,1.274,not_available,not_available,not_available,completed_summary_only,user_provided_external

@@ -1,0 +1,22 @@
+{
+  "experiment_id": "pilot_base_stock_prepare",
+  "experiment_type": "diagnostic",
+  "mode": "pilot",
+  "method": "base_stock",
+  "scenario_config": "configs/reproduction/serial_merton.json",
+  "algorithm_config": null,
+  "baseline_config": "configs/baselines/nonstationary_base_stock.json",
+  "training_seed": 0,
+  "evaluation_seed": 82000,
+  "training_steps": 0,
+  "episode_length": 200,
+  "device": "cpu",
+  "output_root": "results/pilot",
+  "checkpoint_root": "results/pilot/checkpoints",
+  "holding_costs": [1.0, 1.0, 1.0],
+  "backorder_costs": [1.0, 1.0, 1.0],
+  "checkpoint_interval_updates": 1,
+  "evaluation_traces": 5,
+  "deterministic_evaluation": true,
+  "warmup_histories_path": null
+}

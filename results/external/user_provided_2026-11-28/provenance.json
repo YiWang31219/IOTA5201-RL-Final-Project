@@ -1,0 +1,36 @@
+{
+  "received_date": "2026-11-28",
+  "recorded_date": "2026-11-29",
+  "source": "user-provided screenshots in Codex conversation",
+  "source_files": {
+    "mean_results_table.png": {
+      "sha256": "0F3642DBEE2F9E67D331B575D15C7E006A7B1D6746252894F5931CA25B429797"
+    },
+    "global_bullwhip_definition.png": {
+      "sha256": "2E4A8FBF04091C6E6A2A87E26400592783C7E30F4718F378A4D6235A198FC156"
+    }
+  },
+  "user_assertions": {
+    "aggregation": "arithmetic mean over 10 seeds",
+    "only_mean_required": true,
+    "walmart_used_as_final_extension": true,
+    "walmart_zero_shot_confirmed": true,
+    "walmart_retraining_or_tuning": false
+  },
+  "global_bullwhip_definition": "product over i=1..3 of sigma(d_i(t,t+tau))/mu(d_i(t,t+tau))",
+  "derived_delta_definition": "100 * (BaseStock - Method) / BaseStock; positive means improvement because lower is better",
+  "transcription_correction": "Merton PPO delta global bullwhip is -24.58%, not the +24.58% displayed in the source screenshot",
+  "known_missing_provenance": [
+    "training seed identifiers",
+    "per-seed values and standard deviations",
+    "training transition budget",
+    "checkpoint-selection rule",
+    "test trace identifiers",
+    "raw evaluation files"
+  ],
+  "integration_decision": {
+    "merton": "accepted as user-provided external 10-seed mean summary for approximate Part A reporting",
+    "walmart": "accepted as the final zero-shot Part B summary after user confirmation of frozen Merton policies and no Walmart retraining/tuning",
+    "phase10_poisson": "not supplied; earlier Poisson plan superseded and archived"
+  }
+}
