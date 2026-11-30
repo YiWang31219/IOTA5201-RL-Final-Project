@@ -15,8 +15,9 @@ Audit date: 2026-11-29 (Asia/Shanghai)
 - The project root originally had no Git repository, history, branch, or remote.
 - A new independent Git repository was initialized on `main`; no history or remote was overwritten.
 - The only pre-existing nested repository is the official clone under `upstream/original_repository/`. The entire `upstream/` tree is ignored and is not staged.
-- GitHub CLI 2.106.0 was subsequently installed from GitHub's checksum-verified portable Windows archive and added to the current user's `PATH`. Authentication is still pending, so repository creation/upload remains blocked until the user completes browser login.
-- No remote origin has been configured or invented.
+- GitHub CLI 2.106.0 was installed from GitHub's checksum-verified portable Windows archive and added to the current user's `PATH`.
+- Browser authentication completed for GitHub account `YiWang31219` using the system keyring; no token was written to the repository.
+- Private repository `YiWang31219/IOTA5201-RL-Final-Project` was created, `origin` was configured, and local `main` was pushed and set to track `origin/main`.
 
 ## Upload-set audit
 
@@ -69,25 +70,20 @@ No new license is asserted for upstream code. The new repository intentionally d
 - README commands: train/evaluate/matrix/aggregate/plot entry points were previously executed or CLI-validated in the final project audit.
 - Final result provenance: summary tables trace to `results/external/user_provided_2026-11-28/mean_results.csv` and its provenance record; per-seed raw evidence remains unavailable.
 
-## Publication blocker and exact continuation commands
+## Publication result and future update command
 
-Open a new PowerShell window, authenticate through the browser, then create and push the private repository:
+Publication completed at:
+
+`https://github.com/YiWang31219/IOTA5201-RL-Final-Project`
+
+The repository was verified as Private. Future audited updates can be pushed from the project root with:
 
 ```powershell
-gh auth login --hostname github.com --git-protocol https --web
 gh auth status
-gh repo create IOTA5201-RL-Final-Project `
-  --private `
-  --description "Reproduction and Extension of Multi-Agent Deep Reinforcement Learning for Multi-Echelon Inventory Management." `
-  --source . --remote origin --push
+git push origin main
 ```
 
-Do not enter a password or personal access token into project files or chat. If the repository is created manually instead, verify it is Private and then run:
-
-```powershell
-git remote add origin https://github.com/<account>/IOTA5201-RL-Final-Project.git
-git push -u origin main
-```
+Do not enter a password or personal access token into project files or chat.
 
 Before either push, run `git remote -v`, `git status`, and `git diff --cached --check`. Never force push an existing repository.
 
