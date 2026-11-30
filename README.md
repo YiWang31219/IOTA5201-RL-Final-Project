@@ -1,6 +1,6 @@
 # IOTA 5201 Final Project: Multi-Echelon Inventory Reinforcement Learning
 
-This repository contains an independent course-project code and experiment package for HKUST(GZ) IOTA 5201, Path 1: reproduce and extend a peer-reviewed reinforcement-learning paper. It is **not** the authors' official implementation.
+This repository contains an independent course-project code and experiment package for HKUST(GZ) IOTA 5201, Path 1: reproduce and extend a peer-reviewed reinforcement-learning paper. 
 
 ## Original paper
 
