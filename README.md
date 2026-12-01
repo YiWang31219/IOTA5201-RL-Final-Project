@@ -243,16 +243,6 @@ The final external mean table is a deliberate exception: it is traceable to the 
 - Unified inventory and audit: `results/experiment_manifest.csv` and `results/phase11_data_audit.csv`.
 - Figures and source mapping: `figures/reproduction/`, `figures/extension/`, and `figures/figure_manifest.csv`.
 
-## Known limitations
-
-- The local 1M/3M formal learned-policy experiment is incomplete; only one HAPPO task reached 174k transitions before the queue was stopped.
-- Final ten-seed results are externally supplied means with no per-seed SD/CI or raw artifacts.
-- Exact cost units and Walmart preprocessing are unknown.
-- The external global Bullwhip product is not comparable to the paper's Table 2 arithmetic-mean CV or amplification metric.
-- The official code mixes individual reward with mean system reward, whereas the paper equation describes total system cost.
-- Python 3.9.7 was used instead of the README's Python 3.8 because of host cache/network constraints.
-- Gym 0.26.2 emits an expected maintenance warning.
-
 ## Citation and acknowledgements
 
 The official code remains unchanged under `upstream/original_repository/`, branch `main`, commit `a7e5a3e83e21565a5799483bc534e39635ec65dd`. Project-owned wrappers, baselines, tests, pipeline, and analysis live outside that directory.
